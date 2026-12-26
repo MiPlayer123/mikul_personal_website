@@ -31,7 +31,7 @@
     "react-simple-maps": "^3.0.0",
     "react-vertical-timeline-component": "^3.6.0",
     "remark-gfm": "^4.0.1",
-    "resend": "^4.0.0",
+    "resend": "^6.51.2",
     "sharp": "^0.35.3",
     "world-atlas": "^2.0.2"
   },
@@ -53,6 +53,9 @@
   },
   "overrides": {
     "sharp": "$sharp",
-    "postcss": "$postcss"
+    "postcss": "$postcss",
+    "d3-color": "^3.1.1",
+    "domutils": "^4.1.2",
+    "postcss-selector-parser": "^6.1.6"
   }
 }
