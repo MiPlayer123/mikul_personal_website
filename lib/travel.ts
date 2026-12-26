@@ -99,6 +99,7 @@ export const visitedCountries = [
   "Antarctica",
   "Dominican Rep.",
   "Jamaica",
+  "Australia",
 ] as const;
 
 // Visited countries too small to appear on the 110m world map - drawn as
@@ -134,6 +135,7 @@ export const countryMeta: Record<string, { label: string; iso2: string }> = {
   Antarctica: { label: "Antarctica", iso2: "AQ" },
   "Dominican Rep.": { label: "Dominican Republic", iso2: "DO" },
   Jamaica: { label: "Jamaica", iso2: "JM" },
+  Australia: { label: "Australia", iso2: "AU" },
 };
 
 export const visitedParks: readonly ParkVisit[] = [
@@ -363,6 +365,7 @@ const COUNTRY_CENTROIDS: Record<string, { lat: number; lng: number }[]> = {
   Antarctica: [{ lat: -66.0, lng: -60.0 }],
   "Dominican Rep.": [{ lat: 18.9, lng: -70.5 }],
   Jamaica: [{ lat: 18.1, lng: -77.3 }],
+  Australia: [{ lat: -25.0, lng: 134.0 }],
 };
 
 // Derived values used across the page

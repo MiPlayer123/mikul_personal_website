@@ -185,7 +185,7 @@ export const projectsData = [
       "A controller that tunes a robot policy's compute and the Jetson's power state on the fly to cut energy per task.",
     tags: ["Robotics", "Edge AI", "Jetson", "Energy"],
     imageUrl: loopwatt,
-    url: "",
+    url: "https://sucrammal.github.io/loopwatt/",
   },
   {
     title: "Keel Financial OS",
